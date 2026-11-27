@@ -1,87 +1,88 @@
-# **Daniel Arndt**
+# Daniel Arndt
 
-Desenvolvo aplicações web, APIs, integrações e automações. Atualmente, atuo na [NDT digital](https://ndtdigital.com.br/), trabalhando com desenvolvimento de sistemas, produtos digitais e infraestrutura de aplicações.
+> [!NOTE]
+> Looking for the Brazilian Portuguese version? [Read it here](./PT-BR/README.md).
 
-Também mantenho projetos open source (código aberto) e ferramentas próprias. Nos meus momentos livres, gosto de estudar C++, desenvolver bibliotecas e explorar conceitos de sistemas embarcados e programação de baixo nível.
+I develop web applications, APIs, integrations, and automation solutions. I currently work at [NDT digital](https://ndtdigital.com.br/), focusing on software development, digital products, and application infrastructure.
 
-## Projetos em destaque
+I also maintain open-source projects and build my own tools. In my spare time, I enjoy studying C++, developing libraries, and exploring embedded systems and low-level programming concepts.
 
-* **[CNPJ DB Loader](https://github.com/DanielArndt0/cnpj-db-loader):** ferramenta CLI para baixar, processar e importar dados públicos de CNPJ da Receita Federal no PostgreSQL.
-* **[CNPJ API](https://github.com/DanielArndt0/cnpj-api):** API REST para consulta de dados empresariais, com filtros, paginação e integração com aplicações.
-* **[Brutils](https://github.com/DanielArndt0/brutils):** ferramenta CLI com utilitários para CPF, CNPJ, CEP, JSON, strings, hashes e outras operações.
-* **[Email Marketing](https://github.com/DanielArndt0/email-marketing):** sistema para gerenciamento de campanhas, contatos e processamento assíncrono de e-mails.
-* **[PyDF](https://github.com/DanielArndt0/pydf):** biblioteca e CLI em Python para processamento de PDFs e exportação de dados. Desenvolvido em colaboração com [Davi Arndt](https://github.com/daviarndt).
-* **[Matterbloom](https://github.com/DanielArndt0/matterbloom):** sandbox científico 2D desenvolvido em C++, com simulação de materiais e interações físicas.
+## Featured Projects
+
+- **[CNPJ DB Loader](https://github.com/DanielArndt0/cnpj-db-loader):** CLI tool for downloading, processing, and importing Brazil's public CNPJ registration data, provided by the Brazilian Federal Revenue Service (Receita Federal do Brasil), into PostgreSQL.
+- **[CNPJ API](https://github.com/DanielArndt0/cnpj-api):** REST API for querying business information, featuring filters, pagination, and application integrations.
+- **[Brutils](https://github.com/DanielArndt0/brutils):** CLI toolkit providing utilities for Brazilian CPF and CNPJ identifiers, postal codes (CEP), JSON, strings, hashes, and other operations.
+- **[Email Marketing](https://github.com/DanielArndt0/email-marketing):** System for managing email campaigns, contacts, and asynchronous email processing.
+- **[PyDF](https://github.com/DanielArndt0/pydf):** Python library and CLI for PDF processing and data export. Developed in collaboration with [Davi Arndt](https://github.com/daviarndt).
+- **[Matterbloom](https://github.com/DanielArndt0/matterbloom):** C++-based 2D scientific sandbox featuring material simulation and physical interactions.
 
 ### PJDados
 
-O [PJDados](https://pjdados.com.br/) é um produto da NDT digital voltado à consulta de informações empresariais e à geração de listas comerciais B2B segmentadas.
+[PJDados](https://pjdados.com.br/) is a product by NDT digital focused on the Brazilian market. It provides access to Brazilian business information based on public company registration data from the Brazilian Federal Revenue Service (Receita Federal do Brasil), enabling business lookups and the generation of segmented B2B prospect lists.
 
-Atualmente, o projeto está em manutenção e redesenvolvimento, com relançamento previsto futuramente.
+## npm Packages
 
-## Pacotes npm
+- [@danielarndt0/cnpj-db-loader](https://www.npmjs.com/package/@danielarndt0/cnpj-db-loader): importing Brazil's public CNPJ registration data from Receita Federal do Brasil into PostgreSQL.
+- [@ndt-digital/cnpj-db-runner](https://www.npmjs.com/package/@ndt-digital/cnpj-db-runner): Scheduling, execution, and monitoring of CNPJ DB Loader.
+- [@ndt-digital/seo-indexer](https://www.npmjs.com/package/@ndt-digital/seo-indexer): Generation of sitemaps and programmatic SEO files.
+- [@danielarndt0/brutils-cli](https://www.npmjs.com/package/@danielarndt0/brutils-cli): A collection of command-line utilities for developers.
 
-* [@danielarndt0/cnpj-db-loader](https://www.npmjs.com/package/@danielarndt0/cnpj-db-loader): importação de dados públicos de CNPJ para PostgreSQL.
-* [@ndt-digital/cnpj-db-runner](https://www.npmjs.com/package/@ndt-digital/cnpj-db-runner): agendamento, execução e monitoramento do CNPJ DB Loader.
-* [@ndt-digital/seo-indexer](https://www.npmjs.com/package/@ndt-digital/seo-indexer): geração de sitemaps e arquivos de SEO programático.
-* [@danielarndt0/brutils-cli](https://www.npmjs.com/package/@danielarndt0/brutils-cli): conjunto de utilitários para desenvolvedores via terminal.
+## Windows Tools
 
-## Ferramentas para Windows
+Scripts for customizing Windows 10 and 11 context menus, featuring installation and removal through PowerShell.
 
-Scripts para personalizar o menu de contexto do Windows 10 e 11, com instalação e remoção por PowerShell.
+- **[VS Code Context Menu](https://github.com/DanielArndt0/vscode-context-menu-windows):** Adds options to open files and folders directly in Visual Studio Code.
+- **[CMD Context Menu](https://github.com/DanielArndt0/cmd-context-menu-windows):** Allows opening Command Prompt directly in the selected folder from File Explorer.
+- **[PowerShell Context Menu](https://github.com/DanielArndt0/powershell-context-menu-windows):** Allows opening PowerShell directly in the selected directory.
 
-* **[VS Code Context Menu](https://github.com/DanielArndt0/vscode-context-menu-windows):** adiciona opções para abrir arquivos e pastas diretamente no Visual Studio Code.
-* **[CMD Context Menu](https://github.com/DanielArndt0/cmd-context-menu-windows):** permite abrir o Prompt de Comando na pasta selecionada pelo Explorador.
-* **[PowerShell Context Menu](https://github.com/DanielArndt0/powershell-context-menu-windows):** permite abrir o PowerShell diretamente no diretório selecionado.
+## Studies and Development
 
-## Estudos e desenvolvimento
+I enjoy exploring low-level programming concepts, data structures, templates, and C++ language features. This interest is reflected in the development of small, reusable libraries with minimal dependencies.
 
-Gosto de estudar conceitos de programação de baixo nível, estruturas de dados, templates e recursos da linguagem C++. Parte desse interesse está no desenvolvimento de bibliotecas pequenas, reutilizáveis e com poucas dependências.
+### C/C++ Libraries
 
-### Bibliotecas C/C++
+Study and experimental projects, primarily header-only, with support for C++11 or later.
 
-Projetos de estudo e experimentação, principalmente em formato header-only e com suporte a C++11 ou superior.
+- **[Num](https://github.com/DanielArndt0/num):** Numeric wrapper providing arithmetic operators, comparisons, and string conversion.
+- **[Vector](https://github.com/DanielArndt0/vector):** Dynamic array implementation featuring memory management, capacity handling, and copy and move operations.
+- **[Duet](https://github.com/DanielArndt0/duet):** Structure for storing pairs of values, supporting different data types.
+- **[Same](https://github.com/DanielArndt0/same):** Compile-time type comparison using templates.
+- **[Primitive](https://github.com/DanielArndt0/primitive):** Identification of fundamental C++ types.
+- **[Expr](https://github.com/DanielArndt0/expr):** Type inspection in unevaluated expressions using `decltype`.
+- **[Rref](https://github.com/DanielArndt0/rref):** Exploration of rvalue references and reference collapsing rules.
+- **[Typestr](https://github.com/DanielArndt0/typestr):** Type name retrieval for diagnostics and experimentation.
+- **[Bitkit](https://github.com/DanielArndt0/bitkit):** Macros for bit manipulation, masks, shifts, and byte extraction in C and C++.
 
-* **[Num](https://github.com/DanielArndt0/num):** wrapper numérico com operadores aritméticos, comparações e conversão para string.
-* **[Vector](https://github.com/DanielArndt0/vector):** implementação de array dinâmico com gerenciamento de memória, capacidade e operações de cópia e movimentação.
-* **[Duet](https://github.com/DanielArndt0/duet):** estrutura para armazenar pares de valores, com suporte a diferentes tipos.
-* **[Same](https://github.com/DanielArndt0/same):** comparação de tipos em tempo de compilação utilizando templates.
-* **[Primitive](https://github.com/DanielArndt0/primitive):** identificação de tipos fundamentais da linguagem C++.
-* **[Expr](https://github.com/DanielArndt0/expr):** inspeção de tipos em expressões não avaliadas, utilizando `decltype`.
-* **[Rref](https://github.com/DanielArndt0/rref):** manipulação de referências rvalue e regras de colapso de referências.
-* **[Typestr](https://github.com/DanielArndt0/typestr):** obtenção de nomes de tipos para diagnóstico e experimentação.
-* **[Bitkit](https://github.com/DanielArndt0/bitkit):** macros para manipulação de bits, máscaras, deslocamentos e extração de bytes em C e C++.
+### Other Projects
 
-### Outros projetos
+Among my experimental projects is [SimpleOS](https://github.com/DanielArndt0/SimpleOS), an experimental system developed in C++ for the ATmega328P microcontroller, exploring execution management, memory, and peripheral communication.
 
-Entre meus projetos de estudo está o [SimpleOS](https://github.com/DanielArndt0/SimpleOS), um sistema experimental desenvolvido em C++ para o microcontrolador ATmega328P, explorando gerenciamento de execução, memória e comunicação com periféricos.
+I have also developed projects on other platforms, such as [Talkio](https://github.com/DanielArndt0/Talkio), a real-time messaging application built with Flutter and Firebase.
 
-Também desenvolvi projetos em outras plataformas, como o [Talkio](https://github.com/DanielArndt0/Talkio), aplicativo de mensagens em tempo real com Flutter e Firebase.
+## Embedded Systems
 
-## Sistemas embarcados
+I am interested in electronics, microcontrollers, and firmware development. I maintain projects using ESP32, PIC, and Arduino platforms, including communication examples, timers, peripheral interfacing, and integration with external services.
 
-Tenho interesse em eletrônica, microcontroladores e desenvolvimento de firmware. Mantenho projetos com ESP32, PIC e Arduino, incluindo exemplos de comunicação, temporizadores, leitura de periféricos e integração com serviços externos.
-
-* **[ESP32 AWS IoT](https://github.com/DanielArndt0/esp32-aws-iot):** comunicação MQTT segura com AWS IoT Core utilizando certificados X.509.
-* **[ESP32 Gemini IoT](https://github.com/DanielArndt0/esp32-gemini-iot):** integração com a API do Google Gemini e display OLED, desenvolvida para meu canal [Lab Embarcado](https://www.youtube.com/@LabEmbarcado).
-* **[PIC UART](https://github.com/DanielArndt0/pic-uart):** comunicação serial USART no PIC16F877A.
-* **[PIC Timer](https://github.com/DanielArndt0/pic-timer):** utilização do Timer0 e interrupções no PIC16F628A.
-* **[PIC Analog Read](https://github.com/DanielArndt0/pic-analog-read):** leitura de entradas analógicas com conversor ADC no PIC16F877A.
-* **[PIC EEPROM](https://github.com/DanielArndt0/pic-eeprom):** leitura e escrita na EEPROM dos microcontroladores PIC12F629 e PIC12F675.
-* **[PIC Pulse Generator](https://github.com/DanielArndt0/pic-pulse-generator):** gerador de pulsos com PIC16F648A e displays de sete segmentos.
-* **[Intervalômetro](https://github.com/DanielArndt0/intervalometro):** controlador para câmeras DSLR com Arduino Nano, potenciômetro e display OLED.
-* **[ESP32 SSID Spammer](https://github.com/DanielArndt0/esp32-ssid-spammer):** estudo experimental sobre quadros beacon e comunicação Wi-Fi em ambiente controlado.
+- **[ESP32 AWS IoT](https://github.com/DanielArndt0/esp32-aws-iot):** Secure MQTT communication with AWS IoT Core using X.509 certificates.
+- **[ESP32 Gemini IoT](https://github.com/DanielArndt0/esp32-gemini-iot):** Integration with the Google Gemini API and an OLED display, developed for my [Lab Embarcado](https://www.youtube.com/@LabEmbarcado) channel.
+- **[PIC UART](https://github.com/DanielArndt0/pic-uart):** USART serial communication on the PIC16F877A.
+- **[PIC Timer](https://github.com/DanielArndt0/pic-timer):** Timer0 configuration and interrupt handling on the PIC16F628A.
+- **[PIC Analog Read](https://github.com/DanielArndt0/pic-analog-read):** Analog input reading using the ADC on the PIC16F877A.
+- **[PIC EEPROM](https://github.com/DanielArndt0/pic-eeprom):** EEPROM read and write operations on the PIC12F629 and PIC12F675 microcontrollers.
+- **[PIC Pulse Generator](https://github.com/DanielArndt0/pic-pulse-generator):** Pulse generator using the PIC16F648A and seven-segment displays.
+- **[Intervalômetro](https://github.com/DanielArndt0/intervalometro):** DSLR camera intervalometer built with an Arduino Nano, potentiometer, and OLED display.
+- **[ESP32 SSID Spammer](https://github.com/DanielArndt0/esp32-ssid-spammer):** Experimental study of beacon frames and Wi-Fi communication in a controlled environment.
 
 ## Gists
 
-Mantenho [Gists públicos](https://gist.github.com/DanielArndt0) com scripts, exemplos e soluções para tarefas específicas de desenvolvimento.
+I maintain [public Gists](https://gist.github.com/DanielArndt0) containing scripts, examples, and solutions for specific development tasks.
 
-Outros projetos estão disponíveis na seção de [repositórios](https://github.com/DanielArndt0?tab=repositories).
+More projects are available in my [repositories](https://github.com/DanielArndt0?tab=repositories).
 
-## Contato
+## Contact
 
-Estou aberto a oportunidades de emprego, colaborações e contratos para desenvolvimento de software.
+I am open to job opportunities, collaborations, and software development contracts.
 
-[Formulário de contato](https://ndtdigital.com.br/contato) | [LinkedIn](https://www.linkedin.com/in/danielarndt2002/) | [Gravatar](https://gravatar.com/danielarndt0) | [NDT digital.](https://ndtdigital.com.br)
+[Contact Form](https://ndtdigital.com.br/contato) | [LinkedIn](https://www.linkedin.com/in/danielarndt2002/) | [Gravatar](https://gravatar.com/danielarndt0) | [NDT digital.](https://ndtdigital.com.br)
 
 [daniel@ndtdigital.com.br](mailto:daniel@ndtdigital.com.br)
