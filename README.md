@@ -20,7 +20,7 @@ I also maintain open-source projects and build my own tools. In my spare time, I
 
 [PJDados](https://pjdados.com.br/) is a product by NDT digital focused on the Brazilian market. It provides access to Brazilian business information based on public company registration data from the Brazilian Federal Revenue Service (Receita Federal do Brasil), enabling business lookups and the generation of segmented B2B prospect lists.
 
-## npm Packages
+## npm packages
 
 - [@danielarndt0/cnpj-db-loader](https://www.npmjs.com/package/@danielarndt0/cnpj-db-loader): importing Brazil's public CNPJ registration data from Receita Federal do Brasil into PostgreSQL.
 - [@ndt-digital/cnpj-db-runner](https://www.npmjs.com/package/@ndt-digital/cnpj-db-runner): Scheduling, execution, and monitoring of CNPJ DB Loader.
@@ -37,11 +37,21 @@ Scripts for customizing Windows 10 and 11 context menus, featuring installation 
 
 ## Studies and Development
 
-I enjoy exploring low-level programming concepts, data structures, templates, and C++ language features. This interest is reflected in the development of small, reusable libraries with minimal dependencies.
+I enjoy exploring low-level programming concepts, data structures, templates, and C++ language features. This interest is reflected in the development of experimental projects, embedded software architecture, and reusable libraries.
 
-### C/C++ Libraries
+### Modular Hardware Abstraction Architecture (MHAA)
 
-I develop lightweight, reusable and general-purpose C and C++ libraries as part of [CCL (Common C/C++ Libraries)](https://github.com/ccl-libs).
+I develop the [MHAA](https://github.com/mhaa-arch), an architectural study in C++ focused on embedded software.
+
+The project explores a modular, layered approach to hardware abstraction, separating hardware definitions, Peripheral Contracts, MCU-specific adapters, and reusable Core modules. Its goal is to enable source-level portability across compatible microcontrollers.
+
+Current development focuses on hardware mapping and the implementation of MCU Adapters.
+
+**[Explore MHAA →](https://github.com/mhaa-arch)**
+
+### Common C/C++ Libraries (CCL)
+
+I develop lightweight, reusable, and general-purpose C and C++ libraries through [CCL](https://github.com/ccl-libs).
 
 Here are some selected projects:
 
@@ -54,25 +64,24 @@ Here are some selected projects:
 
 **[Explore all libraries →](https://github.com/ccl-libs)**
 
+### Embedded Systems
+
+I develop and maintain embedded systems projects through [Microcontroller Common Components (MCC)](https://github.com/mcc-embedded), an organization focused on microcontroller-based software, including libraries, modules, components, and firmware projects.
+
+The projects cover platforms such as ESP32, PIC, and Arduino, exploring communication protocols, peripheral configuration, hardware interfacing, and integration with external services.
+
+- **[ESP32 AWS IoT](https://github.com/DanielArndt0/esp32-aws-iot):** Secure MQTT communication with AWS IoT Core using X.509 certificates.
+- **[ESP32 Gemini IoT](https://github.com/DanielArndt0/esp32-gemini-iot):** Integration with the Google Gemini API and an OLED display, developed for my [Lab Embarcado](https://www.youtube.com/@LabEmbarcado) channel.
+- **[ESP32 SSID Spammer](https://github.com/DanielArndt0/esp32-ssid-spammer):** Experimental study of beacon frames and Wi-Fi communication in a controlled environment.
+- **[PIC EEPROM](https://github.com/DanielArndt0/pic-eeprom):** EEPROM read and write operations on the PIC12F629 and PIC12F675 microcontrollers.
+
+Other embedded projects, libraries, and components are available at [MCC](https://github.com/mcc-embedded).
+
 ### Other Projects
 
 Among my experimental projects is [SimpleOS](https://github.com/DanielArndt0/SimpleOS), an experimental system developed in C++ for the ATmega328P microcontroller, exploring execution management, memory, and peripheral communication.
 
 I have also developed projects on other platforms, such as [Talkio](https://github.com/DanielArndt0/Talkio), a real-time messaging application built with Flutter and Firebase.
-
-## Embedded Systems
-
-I am interested in electronics, microcontrollers, and firmware development. I maintain projects using ESP32, PIC, and Arduino platforms, including communication examples, timers, peripheral interfacing, and integration with external services.
-
-- **[ESP32 AWS IoT](https://github.com/DanielArndt0/esp32-aws-iot):** Secure MQTT communication with AWS IoT Core using X.509 certificates.
-- **[ESP32 Gemini IoT](https://github.com/DanielArndt0/esp32-gemini-iot):** Integration with the Google Gemini API and an OLED display, developed for my [Lab Embarcado](https://www.youtube.com/@LabEmbarcado) channel.
-- **[PIC UART](https://github.com/DanielArndt0/pic-uart):** USART serial communication on the PIC16F877A.
-- **[PIC Timer](https://github.com/DanielArndt0/pic-timer):** Timer0 configuration and interrupt handling on the PIC16F628A.
-- **[PIC Analog Read](https://github.com/DanielArndt0/pic-analog-read):** Analog input reading using the ADC on the PIC16F877A.
-- **[PIC EEPROM](https://github.com/DanielArndt0/pic-eeprom):** EEPROM read and write operations on the PIC12F629 and PIC12F675 microcontrollers.
-- **[PIC Pulse Generator](https://github.com/DanielArndt0/pic-pulse-generator):** Pulse generator using the PIC16F648A and seven-segment displays.
-- **[Intervalômetro](https://github.com/DanielArndt0/intervalometro):** DSLR camera intervalometer built with an Arduino Nano, potentiometer, and OLED display.
-- **[ESP32 SSID Spammer](https://github.com/DanielArndt0/esp32-ssid-spammer):** Experimental study of beacon frames and Wi-Fi communication in a controlled environment.
 
 ## Gists
 
