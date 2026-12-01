@@ -41,17 +41,18 @@ I enjoy exploring low-level programming concepts, data structures, templates, an
 
 ### C/C++ Libraries
 
-Study and experimental projects, primarily header-only, with support for C++11 or later.
+I develop lightweight, reusable and general-purpose C and C++ libraries as part of [CCL (Common C/C++ Libraries)](https://github.com/ccl-libs).
 
-- **[Num](https://github.com/DanielArndt0/num):** Numeric wrapper providing arithmetic operators, comparisons, and string conversion.
-- **[Vector](https://github.com/DanielArndt0/vector):** Dynamic array implementation featuring memory management, capacity handling, and copy and move operations.
-- **[Duet](https://github.com/DanielArndt0/duet):** Structure for storing pairs of values, supporting different data types.
-- **[Same](https://github.com/DanielArndt0/same):** Compile-time type comparison using templates.
-- **[Primitive](https://github.com/DanielArndt0/primitive):** Identification of fundamental C++ types.
-- **[Expr](https://github.com/DanielArndt0/expr):** Type inspection in unevaluated expressions using `decltype`.
-- **[Rref](https://github.com/DanielArndt0/rref):** Exploration of rvalue references and reference collapsing rules.
-- **[Typestr](https://github.com/DanielArndt0/typestr):** Type name retrieval for diagnostics and experimentation.
-- **[Bitkit](https://github.com/DanielArndt0/bitkit):** Macros for bit manipulation, masks, shifts, and byte extraction in C and C++.
+Here are some selected projects:
+
+| Library | Description |
+|---|---|
+| [Num](https://github.com/ccl-libs/num) | Numeric wrapper with arithmetic operators, comparisons and string conversion. |
+| [Vector](https://github.com/ccl-libs/vector) | Dynamic array implementation with memory and capacity management. |
+| [Duet](https://github.com/ccl-libs/duet) | Lightweight pair implementation supporting different data types. |
+| [Bitkit](https://github.com/ccl-libs/bitkit) | Bit manipulation utilities for C and C++, including masks, shifts and byte extraction. |
+
+**[Explore all libraries →](https://github.com/ccl-libs)**
 
 ### Other Projects
 
