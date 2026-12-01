@@ -43,18 +43,18 @@ Gosto de estudar conceitos de programação de baixo nível, estruturas de dados
 
 ### Bibliotecas C/C++
 
-Projetos de estudo e experimentação, principalmente em formato header-only e com suporte a C++11 ou superior.
+Desenvolvo bibliotecas C e C++ leves, reutilizáveis e de propósito geral por meio da [CCL (Common C/C++ Libraries)](https://github.com/ccl-libs).
 
-- **[Num](https://github.com/DanielArndt0/num):** wrapper numérico com operadores aritméticos, comparações e conversão para string.
-- **[Vector](https://github.com/DanielArndt0/vector):** implementação de array dinâmico com gerenciamento de memória, capacidade e operações de cópia e movimentação.
-- **[Duet](https://github.com/DanielArndt0/duet):** estrutura para armazenar pares de valores, com suporte a diferentes tipos.
-- **[Same](https://github.com/DanielArndt0/same):** comparação de tipos em tempo de compilação utilizando templates.
-- **[Primitive](https://github.com/DanielArndt0/primitive):** identificação de tipos fundamentais da linguagem C++.
-- **[Expr](https://github.com/DanielArndt0/expr):** inspeção de tipos em expressões não avaliadas, utilizando `decltype`.
-- **[Rref](https://github.com/DanielArndt0/rref):** manipulação de referências rvalue e regras de colapso de referências.
-- **[Typestr](https://github.com/DanielArndt0/typestr):** obtenção de nomes de tipos para diagnóstico e experimentação.
-- **[Bitkit](https://github.com/DanielArndt0/bitkit):** macros para manipulação de bits, máscaras, deslocamentos e extração de bytes em C e C++.
+Confira alguns projetos:
 
+| Biblioteca | Descrição |
+|---|---|
+| [Num](https://github.com/ccl-libs/num) | Wrapper numérico com operadores aritméticos, comparações e conversão para string. |
+| [Vector](https://github.com/ccl-libs/vector) | Implementação de array dinâmico com gerenciamento de memória e capacidade. |
+| [Duet](https://github.com/ccl-libs/duet) | Implementação leve de pares de valores com suporte a diferentes tipos. |
+| [Bitkit](https://github.com/ccl-libs/bitkit) | Utilitários de manipulação de bits em C e C++, incluindo máscaras, deslocamentos e extração de bytes. |
+
+**[Ver todas as bibliotecas →](https://github.com/ccl-libs)**
 ### Outros projetos
 
 Entre meus projetos de estudo está o [SimpleOS](https://github.com/DanielArndt0/SimpleOS), um sistema experimental desenvolvido em C++ para o microcontrolador ATmega328P, explorando gerenciamento de execução, memória e comunicação com periféricos.
