@@ -9,7 +9,7 @@ Também mantenho projetos open source (código aberto) e desenvolvo ferramentas 
 
 ## Projetos em destaque
 
-- **[CNPJ DB Loader](https://github.com/DanielArndt0/cnpj-db-loader):** ferramenta CLI para baixar, processar e importar dados públicos de CNPJ da Receita Federal do Brasil para o PostgreSQL.
+- **[CNPJ DB Loader](https://github.com/NDT-Digital/cnpj-db-loader):** ferramenta CLI para baixar, processar e importar dados públicos de CNPJ da Receita Federal do Brasil para o PostgreSQL.
 - **[CNPJ API](https://github.com/DanielArndt0/cnpj-api):** API REST para consulta de informações empresariais, com filtros, paginação e integração com aplicações.
 - **[Brutils](https://github.com/DanielArndt0/brutils):** conjunto de utilitários CLI para documentos brasileiros CPF e CNPJ, CEP, JSON, strings, hashes e outras operações.
 - **[Email Marketing](https://github.com/DanielArndt0/email-marketing):** sistema para gerenciamento de campanhas de e-mail, contatos e processamento assíncrono de mensagens.
