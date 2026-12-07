@@ -9,7 +9,7 @@ I also maintain open-source projects and build my own tools. In my spare time, I
 
 ## Featured Projects
 
-- **[CNPJ DB Loader](https://github.com/DanielArndt0/cnpj-db-loader):** CLI tool for downloading, processing, and importing Brazil's public CNPJ registration data, provided by the Brazilian Federal Revenue Service (Receita Federal do Brasil), into PostgreSQL.
+- **[CNPJ DB Loader](https://github.com/NDT-Digital/cnpj-db-loader):** CLI tool for downloading, processing, and importing Brazil's public CNPJ registration data, provided by the Brazilian Federal Revenue Service (Receita Federal do Brasil), into PostgreSQL.
 - **[CNPJ API](https://github.com/DanielArndt0/cnpj-api):** REST API for querying business information, featuring filters, pagination, and application integrations.
 - **[Brutils](https://github.com/DanielArndt0/brutils):** CLI toolkit providing utilities for Brazilian CPF and CNPJ identifiers, postal codes (CEP), JSON, strings, hashes, and other operations.
 - **[Email Marketing](https://github.com/DanielArndt0/email-marketing):** System for managing email campaigns, contacts, and asynchronous email processing.
